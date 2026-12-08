@@ -1,0 +1,28 @@
+
+project:
+  type: website
+
+website:
+  title: "Nursing Scholar OS"
+  navbar:
+    background: "#801E26"
+    foreground: "#FAF0B5"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/ygchungs2
+
+  page-footer:
+    left: "YUNI CHUNG / EST. 2026"
+    right: "Curiosity has nine lives."
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    anchor-sections: false

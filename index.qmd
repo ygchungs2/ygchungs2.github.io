@@ -1,0 +1,138 @@
+---
+title: "Yoongi (Yuni) Chung"
+page-layout: full
+title-block-style: none
+---
+
+:::::::::: {.desktop}
+
+:::: {.desktop-sidebar}
+
+::: {.desktop-icon}
+[⌂]{.icon-symbol}
+
+[Home](index.qmd)
+:::
+
+::: {.desktop-icon}
+[▤]{.icon-symbol}
+
+[About](about.qmd)
+:::
+
+::: {.desktop-icon}
+[▣]{.icon-symbol}
+
+[Research](#research)
+:::
+
+::: {.desktop-icon}
+[✳]{.icon-symbol}
+
+[GitHub](https://github.com/ygchungs2)
+:::
+
+::::
+
+::::::::: {.desktop-main}
+
+:::::::: {.retro-window}
+
+::: {.window-bar}
+about_yuni.txt
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+::::::: {.window-body}
+
+:::::: {.hero-section}
+
+::: {.eyebrow}
+[ NURSING SCHOLAR ]
+:::
+
+::::: {.hero-identity}
+
+::: {.hero-name}
+
+# Yoongi (Yuni)<br>Chung
+
+:::
+
+:::: {.hero-mascot}
+
+![](cat2.png){.hero-cat fig-alt="Pixel art cat sitting on books"}
+
+::: {.cat-caption}
+curiosity.exe
+:::
+
+::::
+
+:::::
+
+::: {.tagline}
+Nurse. Researcher. Perpetually curious.
+:::
+
+::: {.affiliation}
+PhD Student / School of Nursing  
+University of Washington  
+Seattle, WA
+:::
+
+::::::
+
+:::::::
+
+::::::::
+
+::::: {.retro-window #research}
+
+::: {.window-bar}
+current_inquiries.txt
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+::: {.section-label}
+Current inquiries_
+:::
+
+::: {.inquiry}
+01 / Aging & the human condition
+:::
+
+::: {.inquiry}
+02 / Death, dying & preparedness
+:::
+
+::: {.inquiry}
+03 / Digital health & human-centered care
+:::
+
+::::
+
+:::::
+
+::: {.web-badge}
+BEST VIEWED WITH CURIOSITY
+:::
+
+::: {.taskbar}
+[✳ Start](index.qmd){.start-button}
+
+about_yuni.txt
+
+● ONLINE
+:::
+
+:::::::::
+
+::::::::::
+.hero-name h1 {
+  font-weight: 700 !important;
+}
