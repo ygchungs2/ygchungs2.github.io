@@ -1,0 +1,82 @@
+
+---
+title: "Experiments"
+page-layout: full
+include-in-header:
+  text: |
+    <style>
+    #title-block-header {
+      display: none !important;
+    }
+    </style>
+---
+
+:::::: {.about-page}
+
+::: {.about-header}
+
+# Experiments
+
+Exploring ideas beyond conventional research.
+
+:::
+
+::::: {.retro-window}
+
+::: {.window-bar}
+HERizon
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+[DECEMBER 2026 / HACKATHON]{.about-date}
+
+## HERizon
+
+*Meet the HER on your Horizon.*
+<video controls preload="metadata" playsinline
+       style="width: 100%; border: 1px solid #801E26; margin: 20px 0;">
+  <source src="herizon.mp4" type="video/mp4">
+</video>
+
+**Nucleate PNW × CDL Seattle**  
+Women's Health Research Acceleration Challenge
+
+HERizon is a digital health prototype exploring the future of women's health and mobility through computer vision and predictive modeling.
+
+The prototype combines a camera-based five-times sit-to-stand assessment with data-driven health projections. It draws on NHATS and NHANES data, analyzed separately, to explore personalized insights into mobility and health.
+
+::: {.interest-tags}
+
+[Women's Health]{.interest-tag}
+
+[Computer Vision]{.interest-tag}
+
+[Predictive Modeling]{.interest-tag}
+
+[Digital Health]{.interest-tag}
+
+:::
+
+---
+
+### My contribution
+
+- Clinical and nursing research perspective
+- Research-informed health assessment and product development
+- Interpretation of health-related data
+- Pitch presentation and research communication
+
+### Team
+
+Damien Park, Kevin Lee, Wenting Peng, Zengyu Chen, Hongyu Yu, and Yoongi (Yuni) Chung.
+
+*Developed as a hackathon prototype for exploratory purposes.*
+
+::::
+
+:::::
+
+::::::

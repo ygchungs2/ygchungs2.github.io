@@ -1,3 +1,4 @@
+
 ---
 title: "Yoongi (Yuni) Chung"
 page-layout: full
@@ -6,31 +7,33 @@ title-block-style: none
 
 :::::::::: {.desktop}
 
+
 :::: {.desktop-sidebar}
 
-::: {.desktop-icon}
-[⌂]{.icon-symbol}
+```{=html}
+<a class="desktop-shortcut" href="mailto:ygchung@uw.edu">
+  <span class="icon-symbol">✉</span>
+  <span>Contact</span>
+</a>
 
-[Home](index.qmd)
-:::
+<a class="desktop-shortcut"
+   href="https://scholar.google.com/citations?hl=en&user=LU16CO4AAAAJ"
+   target="_blank" rel="noopener noreferrer">
+  <span class="icon-symbol">▣</span>
+  <span>Scholar</span>
+</a>
 
-::: {.desktop-icon}
-[▤]{.icon-symbol}
+<a class="desktop-shortcut" href="lab-notes.html">
+  <span class="icon-symbol">▤</span>
+  <span>Lab Notes</span>
+</a>
 
-[About](about.qmd)
-:::
-
-::: {.desktop-icon}
-[▣]{.icon-symbol}
-
-[Research](#research)
-:::
-
-::: {.desktop-icon}
-[✳]{.icon-symbol}
-
-[GitHub](https://github.com/ygchungs2)
-:::
+<button class="desktop-shortcut" type="button"
+        onclick="switchCat()">
+  <span class="icon-symbol">🐾</span>
+  <span>Cat.exe</span>
+</button>
+```
 
 ::::
 
@@ -62,11 +65,130 @@ about_yuni.txt
 
 :::: {.hero-mascot}
 
-![](cat2.png){.hero-cat fig-alt="Pixel art cat sitting on books"}
 
-::: {.cat-caption}
-curiosity.exe
-:::
+```{=html}
+<div class="cat-stage">
+
+  <div id="cat-speech" class="cat-speech"
+       role="status" aria-live="polite"></div>
+
+  <img id="random-cat"
+       class="hero-cat"
+       src="cat1.png"
+       alt="Pixel art scholar cat">
+
+</div>
+
+<div id="cat-achievement" class="cat-achievement"
+     role="status" aria-live="polite">
+  <div class="achievement-bar">
+    Achievement unlocked!
+  </div>
+  <div class="achievement-body">
+    <span class="achievement-icon">★</span>
+    <span id="achievement-title"></span>
+  </div>
+</div>
+
+<script>
+  const cats = ["cat1.png", "cat2.png"];
+
+  const catQuotes = [
+    "Publish or purr-ish.",
+    "Correlation is not causation, human.",
+    "Have you checked the literature?",
+    "I demand a statistically significant amount of tuna.",
+    "Reviewer 2 strikes again.",
+    "More coffee. Less confounding.",
+    "My sample size is nine lives.",
+    "Trust me. I'm peer-reviewed.",
+    "The p-value is not the meaning of life.",
+    "My dissertation is still in progress.",
+    "Please cite me properly.",
+    "This requires further investigation.",
+    "Have you considered a mixed-methods approach?",
+    "The data are messy. So am I.",
+    "No thoughts. Just methodological rigor.",
+    "My research interests include naps.",
+    "Academically curious. Emotionally unavailable.",
+    "Major revisions? Again?"
+  ];
+
+  const catAchievements = {
+    1: "Curious Visitor",
+    5: "Research Assistant",
+    10: "Peer Reviewer",
+    20: "Principal Investigator",
+    50: "Tenured Cat",
+    100: "Distinguished Professor of Meowology"
+  };
+
+  let currentCat = Math.floor(Math.random() * cats.length);
+  let previousQuote = -1;
+  let catClicks = 0;
+  let achievementTimer;
+  let speechTimer;
+
+  try {
+    catClicks = Number(localStorage.getItem("scholarCatClicks")) || 0;
+  } catch (e) {}
+
+  document.getElementById("random-cat").src = cats[currentCat];
+
+  function switchCat() {
+    currentCat = (currentCat + 1) % cats.length;
+
+    const cat = document.getElementById("random-cat");
+    cat.src = cats[currentCat];
+
+    let quoteIndex;
+
+    do {
+      quoteIndex = Math.floor(Math.random() * catQuotes.length);
+    } while (quoteIndex === previousQuote);
+
+    previousQuote = quoteIndex;
+
+    const speech = document.getElementById("cat-speech");
+    speech.textContent = catQuotes[quoteIndex];
+    speech.classList.add("visible");
+
+    clearTimeout(speechTimer);
+    speechTimer = setTimeout(() => {
+      speech.classList.remove("visible");
+    }, 7000);
+
+    cat.classList.remove("cat-bounce");
+    void cat.offsetWidth;
+    cat.classList.add("cat-bounce");
+
+    catClicks++;
+
+    try {
+      localStorage.setItem("scholarCatClicks", catClicks);
+    } catch (e) {}
+
+    if (catAchievements[catClicks]) {
+      unlockAchievement(catAchievements[catClicks]);
+    }
+  }
+
+  function unlockAchievement(title) {
+    const popup = document.getElementById("cat-achievement");
+
+    document.getElementById("achievement-title").textContent = title;
+
+    popup.classList.add("visible");
+
+    clearTimeout(achievementTimer);
+
+    achievementTimer = setTimeout(() => {
+      popup.classList.remove("visible");
+    }, 4500);
+  }
+</script>
+```
+
 
 ::::
 
@@ -87,40 +209,6 @@ Seattle, WA
 :::::::
 
 ::::::::
-
-::::: {.retro-window #research}
-
-::: {.window-bar}
-current_inquiries.txt
-
-[_ □ ×]{.window-controls aria-hidden="true"}
-:::
-
-:::: {.window-body}
-
-::: {.section-label}
-Current inquiries_
-:::
-
-::: {.inquiry}
-01 / Aging & the human condition
-:::
-
-::: {.inquiry}
-02 / Death, dying & preparedness
-:::
-
-::: {.inquiry}
-03 / Digital health & human-centered care
-:::
-
-::::
-
-:::::
-
-::: {.web-badge}
-BEST VIEWED WITH CURIOSITY
-:::
 
 ::: {.taskbar}
 [✳ Start](index.qmd){.start-button}

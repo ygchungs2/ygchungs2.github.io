@@ -1,0 +1,266 @@
+
+---
+title: "Research"
+page-layout: full
+title-block-style: none
+---
+
+:::::::: {.research-page}
+
+::: {.research-header}
+
+# Research
+
+[ORCID ↗](https://orcid.org/0009-0001-1774-3586)
+
+:::
+
+::::::: {.retro-window}
+
+::: {.window-bar}
+Research Interests
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+::: {.research-interest}
+
+### 01 / Palliative and End-of-Life Care
+
+Death preparedness, patient–caregiver dyads, and decision-making in serious illness.
+
+:::
+
+::: {.research-interest}
+
+### 02 / Artificial Intelligence and Digital Health
+
+Patient-centered technologies and technology-enabled healthcare interventions.
+
+:::
+
+::: {.research-interest}
+
+### 03 / Aging and Chronic Illness
+
+Frailty, multimorbidity, and healthy aging.
+
+:::
+
+::::
+
+:::::::
+
+::::::: {.retro-window}
+
+::: {.window-bar}
+Research Projects
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+::: {.research-project}
+
+[2026 – PRESENT]{.research-date}
+
+### VOCALE Project
+
+**Research Assistant**  
+University of Washington, School of Nursing  
+PI: Oleg Zaslavsky, PhD
+
+Digital health interventions for frailty and healthy aging in residential communities. My work involves cluster randomized controlled trial methodology, intervention development, REDCap-based research data infrastructure, and community-based implementation.
+
+:::
+
+::: {.research-project}
+
+[2023 – 2025]{.research-date}
+
+### Digital Health and Chronic Disease
+
+**Research Assistant**  
+Chung-Ang University, College of Nursing
+
+Research on digital health technologies for metabolic syndrome prevention and management, health behaviors, and population-based quantitative analysis.
+
+:::
+
+::::
+
+:::::::
+
+::::::: {.retro-window}
+
+::: {.window-bar}
+Publications
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+
+## Peer-reviewed publications
+
+### 2026
+
+::: {.publication}
+
+[Young adults’ perceptions of digital health technology for improving exercise: A qualitative study.](https://doi.org/10.1177/20552076261427149){.publication-title target="_blank" rel="noopener noreferrer"}
+
+Kim, J.-S., Kwon, S., **Chung, Y.**, & Shin, H. (2026).
+
+*Digital Health, 12*, 1–12.
+
+:::
+
+### 2025
+
+::: {.publication}
+
+[Effects of digital health technology literacy, health empowerment, and self-efficacy on health-promoting behaviors among adults in South Korea.](https://doi.org/10.63332/joph.v5i4.1193){.publication-title target="_blank" rel="noopener noreferrer"}
+
+Kim, J. S., Kim, H., Shin, H., & **Chung, Y.** (2025).
+
+*Journal of Posthumanism, 5*(4), 1073–1088.
+
+:::
+
+::: {.publication}
+
+[Health-promoting behavior and health empowerment by types of digital health technology literacy.](https://doi.org/10.4018/IJHISI.391355){.publication-title target="_blank" rel="noopener noreferrer"}
+
+Shin, H., Kim, H., **Chung, Y.**, Kim, B., & Kim, J. S. (2025).
+
+*International Journal of Healthcare Information Systems and Informatics, 20*(1), 1–13.
+
+:::
+
+::: {.publication}
+
+[Second-victim distress, organizational support, and interprofessional collaboration and posttraumatic growth in nurses.](https://doi.org/10.1111/inr.13081){.publication-title target="_blank" rel="noopener noreferrer"}
+
+Shin, H., Kim, J.-S., & **Chung, Y.** (2025).
+
+*International Nursing Review, 72*(1), e13081.
+
+:::
+
+### 2024
+
+::: {.publication}
+
+[Research trends on metabolic syndrome in digital health care using topic modeling: Systematic search of abstracts.](https://doi.org/10.2196/53873){.publication-title target="_blank" rel="noopener noreferrer"}
+
+Lee, K., **Chung, Y.**, & Kim, J. S. (2024).
+
+*Journal of Medical Internet Research, 26*, e53873.
+
+:::
+
+::: {.publication}
+
+[Association between health-related behaviors and obstructive sleep apnea among Korean adults.](https://doi.org/10.1038/s41598-024-72401-3){.publication-title target="_blank" rel="noopener noreferrer"}
+
+**Chung, Y.**, & Kim, J. S. (2024).
+
+*Scientific Reports, 14*(1), 21244.
+
+:::
+
+::: {.publication}
+
+[The role of health empowerment on digital health technology literacy by generation.](https://doi.org/10.5993/AJHB.48.4.8){.publication-title target="_blank" rel="noopener noreferrer"}
+
+**Chung, Y.**, Shin, H., Kim, H., & Kim, J. S. (2024).
+
+*American Journal of Health Behavior, 48*(4), 91–102.
+
+:::
+
+::: {.publication}
+
+[Association between the transition to metabolically unhealthy obesity and lifestyle behavior: A nationwide cohort study.](https://doi.org/10.1111/phn.13338){.publication-title target="_blank" rel="noopener noreferrer"}
+
+Lee, H. H., Shin, H., **Chung, Y.**, & Kim, J.-S. (2024).
+
+*Public Health Nursing, 41*(4), 675–683.
+
+:::
+
+::::
+
+:::::::
+
+::::::: {.retro-window}
+
+::: {.window-bar}
+Conference Presentations
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+### 2026
+
+::: {.publication}
+
+[Multimorbidity patterns and health-related quality of life in middle-aged women by menopausal status: A latent class analysis.]{.publication-title}
+
+**Chung, Y.**, & Kim, J.-S. (2026).
+
+Western Institute of Nursing (WIN) Conference.
+
+[Poster presentation]{.research-date}
+
+:::
+
+::: {.publication}
+
+[Preliminary results from a scoping review on literature-based interventions for people living with dementia.]{.publication-title}
+
+McKiddy, S., **Chung, Y.**, Peng, W., Lee, H.-N., Pergol-Metko, P., Maloy, C., & Belza, B. (2026).
+
+Healthy Aging Forum, University of Washington, Seattle, WA.
+
+[Poster presentation]{.research-date}
+
+:::
+
+### 2023
+
+::: {.publication}
+
+[Predicting metabolically unhealthy obesity among young metabolically healthy obesity population: A nationwide population-based study.]{.publication-title}
+
+Kim, J. S., Lee, H., Shin, H., & **Chung, Y.** (2023).
+
+14th International Nursing Conference.
+
+[Poster presentation]{.research-date}
+
+:::
+
+::: {.publication}
+
+[The effects of second victim distress, organizational support, and interprofessional collaboration on post-traumatic growth in nurses.]{.publication-title}
+
+Shin, H., **Chung, Y.**, & Kim, J. (2023).
+
+14th International Nursing Conference.
+
+[Poster presentation]{.research-date}
+
+:::
+
+::::
+
+:::::::
+
+::::::::

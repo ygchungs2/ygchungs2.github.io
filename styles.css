@@ -541,3 +541,739 @@ blockquote {
 .hero-name h1 * {
   font-weight: 700 !important;
 }
+
+/* ==========================================
+   RESEARCH PAGE
+   ========================================== */
+
+.research-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 25px 65px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.research-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 5px;
+}
+
+.research-header h1 {
+  font-family: var(--sans);
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  color: var(--accent);
+  margin: 0;
+  border: none;
+}
+
+.research-header p {
+  margin: 0;
+}
+
+.research-header a {
+  font-family: var(--mono);
+  font-size: 13px;
+  text-decoration: none;
+  border: 1px solid var(--accent);
+  padding: 8px 15px;
+}
+
+.research-header a:hover {
+  background: var(--accent);
+  color: var(--paper);
+}
+
+/* Research interests */
+
+.research-interest {
+  padding: 18px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.research-interest:first-child {
+  padding-top: 0;
+}
+
+.research-interest:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.research-interest h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0 0 10px;
+}
+
+.research-interest p {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+/* Research projects */
+
+.research-project {
+  padding: 24px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.research-project:first-child {
+  padding-top: 0;
+}
+
+.research-project:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.research-project h3 {
+  font-size: 1.65rem;
+  font-weight: 500;
+  margin: 8px 0 15px;
+}
+
+.research-date {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+
+/* Publications */
+
+.research-page .window-body h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  border: none;
+  margin: 0 0 25px;
+}
+
+.research-page .publication {
+  padding: 18px 0 22px;
+  border-bottom: 1px dashed var(--line);
+}
+
+.research-page .publication:last-child {
+  border-bottom: none;
+}
+
+.research-page .publication-title {
+  display: block;
+  font-family: var(--sans);
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--accent);
+}
+
+.publication p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 8px;
+}
+
+.publication p:last-child {
+  margin-bottom: 0;
+}
+
+.publication strong {
+  font-weight: 700;
+}
+
+.publication em {
+  color: var(--muted);
+}
+
+.research-page .window-body > h3 {
+  font-family: var(--mono);
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--accent);
+  margin-top: 32px;
+  margin-bottom: 10px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .research-page {
+    padding: 25px 15px 40px;
+    gap: 24px;
+  }
+
+  .research-header h1 {
+    font-size: 2.8rem;
+  }
+
+  .research-interest h3 {
+    font-size: 1.1rem;
+  }
+
+  .research-project h3 {
+    font-size: 1.3rem;
+  }
+
+  .research-page .publication-title {
+    font-size: 1rem;
+  }
+
+  .publication p {
+    font-size: 0.9rem;
+  }
+}
+
+/* ==========================================
+   PUBLICATION LINKS
+   ========================================== */
+
+.research-page a.publication-title {
+  color: var(--accent, #801E26);
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.research-page a.publication-title:hover {
+  color: #A34848;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.research-page a.publication-title::after {
+  content: " ↗";
+  font-size: 0.85em;
+  opacity: 0.65;
+}
+
+.research-page a.publication-title:focus-visible {
+  outline: 2px solid #801E26;
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   ABOUT PAGE
+   ========================================== */
+
+.about-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 45px 25px 65px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.about-header h1 {
+  font-family: var(--sans);
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  color: var(--accent, #801E26);
+  margin: 0;
+  border: none;
+}
+
+/* Profile layout */
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--accent, #801E26);
+  border-radius: 0;
+}
+
+.profile-sidebar p {
+  margin-bottom: 15px;
+}
+
+.profile-bio h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 600;
+  color: var(--accent, #801E26);
+  letter-spacing: -0.04em;
+  margin: 0 0 15px;
+  border: none;
+}
+
+.profile-position {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line, #D7C991);
+}
+
+.profile-bio p {
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+/* Academic profile links */
+
+.profile-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.profile-links p {
+  margin: 0;
+}
+
+.profile-links a {
+  display: block;
+  padding: 9px 12px;
+  border: 1px solid var(--accent, #801E26);
+  color: var(--accent, #801E26);
+  font-family: var(--mono);
+  font-size: 13px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.profile-links a:hover {
+  background: var(--accent, #801E26);
+  color: var(--paper, #FAF0B5);
+}
+
+/* Education and experience */
+
+.academic-entry {
+  padding: 22px 0;
+  border-bottom: 1px dashed var(--line, #D7C991);
+}
+
+.academic-entry:first-child {
+  padding-top: 0;
+}
+
+.academic-entry:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.about-date {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--accent, #801E26);
+  letter-spacing: 0.04em;
+}
+
+.academic-entry h3 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--accent, #801E26);
+  margin: 10px 0;
+}
+
+.academic-entry p {
+  line-height: 1.7;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 25px 15px 40px;
+    gap: 24px;
+  }
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .profile-sidebar {
+    max-width: 220px;
+  }
+
+  .profile-bio h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* ==========================================
+   ABOUT PAGE REFINEMENT
+   ========================================== */
+
+.identity-heading {
+  font-family: var(--sans, sans-serif);
+  font-size: 1.65rem;
+  font-weight: 400;
+  color: var(--accent, #801E26);
+  margin: 0 0 12px;
+  letter-spacing: -0.03em;
+}
+
+.identity-heading p {
+  margin: 0;
+}
+
+.about-page .profile-bio h2 {
+  margin-bottom: 8px;
+}
+
+.about-page .profile-position {
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.about-page .profile-bio p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+/* Research interest tags */
+
+.interest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.interest-tags p {
+  margin: 0 !important;
+}
+
+.interest-tag {
+  display: inline-block;
+  border: 1px solid var(--accent, #801E26);
+  color: var(--accent, #801E26);
+  padding: 6px 10px;
+  font-family: var(--mono, monospace);
+  font-size: 11px;
+}
+
+/* Compact academic background */
+
+.compact-entry {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.compact-entry p {
+  margin: 0;
+}
+
+.entry-details {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.entry-details strong {
+  font-weight: 600;
+}
+
+.entry-details em {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.about-page .window-body > h2 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--accent, #801E26);
+  border: none;
+  margin: 0 0 15px;
+}
+
+.about-page hr {
+  border: 0;
+  border-top: 1px dashed var(--line, #D7C991);
+  margin: 22px 0;
+}
+
+@media (max-width: 600px) {
+  .compact-entry {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .identity-heading {
+    font-size: 1.4rem;
+  }
+}
+
+/* ========================================
+   Desktop Cat.exe launcher
+   ======================================== */
+
+.cat-launcher {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: var(--accent, #801E26);
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+.cat-launcher .icon-symbol {
+  font-size: 32px;
+  filter: grayscale(1) brightness(0.5) sepia(1) saturate(4);
+  transition: transform 0.2s ease;
+}
+
+.cat-launcher:hover .icon-symbol {
+  transform: translateY(-4px);
+}
+
+.cat-launcher:hover {
+  text-decoration: underline;
+}
+
+.cat-launcher:active .icon-symbol {
+  transform: scale(0.9);
+}
+
+/* Clickable desktop shortcuts */
+
+.desktop-shortcut {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px 6px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--accent, #801E26) !important;
+  font-family: inherit;
+  font-size: 14px;
+  text-decoration: none !important;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.desktop-shortcut .icon-symbol {
+  font-size: 32px;
+  line-height: 1.2;
+  transition: transform 0.2s ease;
+}
+
+.desktop-shortcut:hover {
+  background: rgba(128, 30, 38, 0.06);
+  border: 1px dashed #801E26;
+}
+
+.desktop-shortcut:hover .icon-symbol {
+  transform: translateY(-3px);
+}
+
+.desktop-shortcut:active .icon-symbol {
+  transform: scale(0.9);
+}
+
+.desktop-shortcut:focus-visible {
+  outline: 2px solid #801E26;
+  outline-offset: 2px;
+}
+
+/* ========================================
+   Scholar Cat Easter Egg
+   ======================================== */
+
+.cat-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Cat speech bubble */
+
+.cat-speech {
+  position: absolute;
+  bottom: 92%;
+  left: 50%;
+  transform: translate(-50%, 8px);
+  width: 220px;
+  max-width: 80vw;
+  padding: 12px 15px;
+  background: #FFF9DF;
+  color: #801E26;
+  border: 2px solid #801E26;
+  box-shadow: 4px 4px 0 #D7C991;
+  font-family: var(--mono, monospace);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  z-index: 20;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.cat-speech.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.cat-speech::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: calc(50% - 7px);
+  width: 14px;
+  height: 14px;
+  background: #FFF9DF;
+  border-right: 2px solid #801E26;
+  border-bottom: 2px solid #801E26;
+  transform: rotate(45deg);
+}
+
+/* Cat reaction animation */
+
+.cat-bounce {
+  animation: scholar-cat-bounce 0.45s ease;
+}
+
+@keyframes scholar-cat-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  35% {
+    transform: translateY(-12px) rotate(-4deg);
+  }
+  70% {
+    transform: translateY(-4px) rotate(3deg);
+  }
+}
+
+/* Hidden achievement notification */
+
+.cat-achievement {
+  position: fixed;
+  bottom: 30px;
+  right: 24px;
+  width: 300px;
+  max-width: calc(100vw - 48px);
+  background: #FFF6CD;
+  border: 2px solid #801E26;
+  box-shadow: 5px 5px 0 #D7C991;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: opacity 0.25s, transform 0.25s;
+  pointer-events: none;
+}
+
+.cat-achievement.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.achievement-bar {
+  background: #801E26;
+  color: #FFF6CD;
+  padding: 8px 12px;
+  font-family: "Pixelify Sans", monospace;
+  font-size: 15px;
+}
+
+.achievement-body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  color: #801E26;
+  font-family: var(--mono, monospace);
+  font-size: 14px;
+}
+
+.achievement-icon {
+  font-size: 30px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-bounce {
+    animation: none;
+  }
+
+  .cat-speech,
+  .cat-achievement {
+    transition: none;
+  }
+}
+
+/* Lock the cat area completely */
+
+.hero-mascot {
+  position: relative !important;
+  width: 240px !important;
+  height: 240px !important;
+  min-height: 240px !important;
+  max-height: 240px !important;
+  flex: 0 0 240px !important;
+  overflow: visible !important;
+}
+
+.cat-stage {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.cat-stage .hero-cat {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  margin: 0 !important;
+}
+
+.cat-stage .cat-speech {
+  position: absolute !important;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .hero-mascot {
+    width: 180px !important;
+    height: 180px !important;
+    min-height: 180px !important;
+    max-height: 180px !important;
+    flex: 0 0 auto !important;
+  }
+}

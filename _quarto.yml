@@ -1,23 +1,41 @@
 
 project:
   type: website
+  output-dir: _site
+  resources:
+    - cat1.png
+    - cat2.png
+    - favicon3.png
+    - profile.jpg
+    - win.jpg
+    - herizon.mp4
+    - CV_Yoongi_Chung.pdf
 
 website:
   title: "Nursing Scholar OS"
+  favicon: favicon3.png
+  site-url: https://ygchungs2.github.io/
+  description: "Academic website of Yoongi (Yuni) Chung, PhD student in Nursing at the University of Washington."
+
   navbar:
-    background: "#801E26"
-    foreground: "#FAF0B5"
     left:
       - href: index.qmd
         text: Home
       - href: about.qmd
         text: About
+      - href: research.qmd
+        text: Research
+      - href: experiments.qmd
+        text: Experiments
+      - href: cv.qmd
+        text: CV
+
     right:
       - icon: github
         href: https://github.com/ygchungs2
 
   page-footer:
-    left: "YUNI CHUNG / EST. 2026"
+    left: "© 2026 Yoongi Chung"
     right: "Curiosity has nine lives."
 
 format:

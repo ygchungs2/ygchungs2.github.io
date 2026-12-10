@@ -1,5 +1,152 @@
 ---
 title: "About"
+page-layout: full
+title-block-style: none
+include-in-header:
+  text: |
+    <style>
+    #title-block-header {
+      display: none !important;
+    }
+    </style>
 ---
 
-About this site
+:::::::: {.about-page}
+
+::: {.about-header}
+
+# About
+
+:::
+
+::::::: {.retro-window}
+
+::: {.window-bar}
+Profile
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::::: {.window-body}
+
+::::: {.profile-grid}
+
+:::: {.profile-sidebar}
+
+![](profile.jpg){.profile-photo fig-alt="Yoongi Chung"}
+
+::: {.profile-links}
+
+[Email](mailto:ygchung@uw.edu)
+
+[ORCID ↗](https://orcid.org/0009-0001-1774-3586){target="_blank"}
+
+[GitHub ↗](https://github.com/ygchungs2){target="_blank"}
+
+:::
+
+::::
+
+:::: {.profile-bio}
+
+## Yoongi (Yuni) Chung
+
+::: {.identity-heading}
+Nurse + Researcher
+:::
+
+::: {.profile-position}
+PhD Student · University of Washington
+:::
+
+I am a nurse and researcher passionate about healthy aging, end-of-life care, and the possibilities of AI and emerging technologies in healthcare.
+
+My clinical roots are in respiratory nursing, where caring for people living with serious illness shaped my understanding of what it means to live well, age well, and die well.
+
+I am curious about how we can bring human understanding and technological innovation together to make care more meaningful.
+
+::: {.interest-tags}
+
+[Healthy Aging]{.interest-tag}
+
+[End-of-Life Care]{.interest-tag}
+
+[AI & Digital Health]{.interest-tag}
+
+:::
+
+::::
+
+:::::
+
+::::::
+
+:::::::
+
+::::::: {.retro-window}
+
+::: {.window-bar}
+Background
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+## Education
+
+::: {.compact-entry}
+
+[2025 – Present]{.about-date}
+
+::: {.entry-details}
+**PhD in Nursing**  
+University of Washington  
+*de Tornyay Pre-doctoral Scholar*
+:::
+
+:::
+
+::: {.compact-entry}
+
+[2025]{.about-date}
+
+::: {.entry-details}
+**MS in Nursing**  
+Chung-Ang University
+:::
+
+:::
+
+::: {.compact-entry}
+
+[2020]{.about-date}
+
+::: {.entry-details}
+**BS in Nursing**  
+Chung-Ang University  
+*Summa Cum Laude*
+:::
+
+:::
+
+---
+
+## Clinical Experience
+
+::: {.compact-entry}
+
+[2020 – 2023]{.about-date}
+
+::: {.entry-details}
+**Registered Nurse · Respiratory Medicine**  
+Samsung Medical Center, South Korea
+:::
+
+:::
+
+::::
+
+:::::::
+
+::::::::
