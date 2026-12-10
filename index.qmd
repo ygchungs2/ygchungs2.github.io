@@ -276,3 +276,33 @@ about_yuni.txt
 :::::::::
 
 ::::::::::
+```{=html}
+<div class="visitor-window">
+  <div class="visitor-title">
+    visitor_log.exe
+  </div>
+
+  <div class="visitor-body">
+    <div class="visitor-label">YUNIVERSE VISITS</div>
+    <div id="visitor-count">------</div>
+    <div class="visitor-message">
+      Another curious mind in the Yuniverse.
+    </div>
+  </div>
+</div>
+
+<script>
+fetch("https://yuniverse.goatcounter.com/counter/TOTAL.json")
+  .then(response => {
+    if (!response.ok) throw new Error("Counter unavailable");
+    return response.json();
+  })
+  .then(data => {
+    document.getElementById("visitor-count").textContent =
+      String(data.count).replace(/\D/g, "").padStart(6, "0");
+  })
+  .catch(() => {
+    document.getElementById("visitor-count").textContent = "------";
+  });
+</script>
+```
