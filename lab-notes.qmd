@@ -1,0 +1,44 @@
+
+---
+title: "Lab Notes"
+page-layout: full
+include-in-header:
+  text: |
+    <style>
+    #title-block-header {
+      display: none !important;
+    }
+    </style>
+---
+
+:::::: {.about-page}
+
+::: {.about-header}
+
+# Lab Notes
+
+:::
+
+::::: {.retro-window}
+
+::: {.window-bar}
+lab_notes.txt
+
+[_ □ ×]{.window-controls aria-hidden="true"}
+:::
+
+:::: {.window-body}
+
+## Thinking in progress.
+
+A collection of unfinished thoughts, research reflections, methodological questions, and things I am curious about.
+
+---
+
+[No entries yet. ▌]{.about-date}
+
+::::
+
+:::::
+
+::::::

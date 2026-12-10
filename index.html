@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./favicon3.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -45,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4a9273a57fa64df9dc25c2a2607f35ae.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5888ef8daf45ae2bc2fe02a4021222d7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,6 +103,18 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./about.html"> 
 <span class="menu-text">About</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./experiments.html"> 
+<span class="menu-text">Experiments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -133,22 +146,25 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="desktop">
 <div class="desktop-sidebar">
-<div class="desktop-icon">
-<p><span class="icon-symbol">⌂</span></p>
-<p><a href="./index.html">Home</a></p>
-</div>
-<div class="desktop-icon">
-<p><span class="icon-symbol">▤</span></p>
-<p><a href="./about.html">About</a></p>
-</div>
-<div class="desktop-icon">
-<p><span class="icon-symbol">▣</span></p>
-<p><a href="#research">Research</a></p>
-</div>
-<div class="desktop-icon">
-<p><span class="icon-symbol">✳</span></p>
-<p><a href="https://github.com/ygchungs2">GitHub</a></p>
-</div>
+<a class="desktop-shortcut" href="mailto:ygchung@uw.edu">
+  <span class="icon-symbol">✉</span>
+  <span>Contact</span>
+</a>
+
+<a class="desktop-shortcut" href="https://scholar.google.com/citations?hl=en&amp;user=LU16CO4AAAAJ" target="_blank" rel="noopener noreferrer">
+  <span class="icon-symbol">▣</span>
+  <span>Scholar</span>
+</a>
+
+<a class="desktop-shortcut" href="lab-notes.html">
+  <span class="icon-symbol">▤</span>
+  <span>Lab Notes</span>
+</a>
+
+<button class="desktop-shortcut" type="button" onclick="switchCat()">
+  <span class="icon-symbol">🐾</span>
+  <span>Cat.exe</span>
+</button>
 </div>
 <div class="desktop-main">
 <div class="retro-window">
@@ -166,10 +182,121 @@ ul.task-list li input[type="checkbox"] {
 <h1>Yoongi (Yuni)<br>Chung</h1>
 </section>
 <div class="hero-mascot">
-<p><img src="cat2.png" class="hero-cat img-fluid" alt="Pixel art cat sitting on books"></p>
-<div class="cat-caption">
-<p>curiosity.exe</p>
+<div class="cat-stage">
+
+  <div id="cat-speech" class="cat-speech" role="status" aria-live="polite"></div>
+
+  <img id="random-cat" class="hero-cat" src="cat1.png" alt="Pixel art scholar cat">
+
 </div>
+
+<div id="cat-achievement" class="cat-achievement" role="status" aria-live="polite">
+  <div class="achievement-bar">
+    Achievement unlocked!
+  </div>
+  <div class="achievement-body">
+    <span class="achievement-icon">★</span>
+    <span id="achievement-title"></span>
+  </div>
+</div>
+
+<script>
+  const cats = ["cat1.png", "cat2.png"];
+
+  const catQuotes = [
+    "Publish or purr-ish.",
+    "Correlation is not causation, human.",
+    "Have you checked the literature?",
+    "I demand a statistically significant amount of tuna.",
+    "Reviewer 2 strikes again.",
+    "More coffee. Less confounding.",
+    "My sample size is nine lives.",
+    "Trust me. I'm peer-reviewed.",
+    "The p-value is not the meaning of life.",
+    "My dissertation is still in progress.",
+    "Please cite me properly.",
+    "This requires further investigation.",
+    "Have you considered a mixed-methods approach?",
+    "The data are messy. So am I.",
+    "No thoughts. Just methodological rigor.",
+    "My research interests include naps.",
+    "Academically curious. Emotionally unavailable.",
+    "Major revisions? Again?"
+  ];
+
+  const catAchievements = {
+    1: "Curious Visitor",
+    5: "Research Assistant",
+    10: "Peer Reviewer",
+    20: "Principal Investigator",
+    50: "Tenured Cat",
+    100: "Distinguished Professor of Meowology"
+  };
+
+  let currentCat = Math.floor(Math.random() * cats.length);
+  let previousQuote = -1;
+  let catClicks = 0;
+  let achievementTimer;
+  let speechTimer;
+
+  try {
+    catClicks = Number(localStorage.getItem("scholarCatClicks")) || 0;
+  } catch (e) {}
+
+  document.getElementById("random-cat").src = cats[currentCat];
+
+  function switchCat() {
+    currentCat = (currentCat + 1) % cats.length;
+
+    const cat = document.getElementById("random-cat");
+    cat.src = cats[currentCat];
+
+    let quoteIndex;
+
+    do {
+      quoteIndex = Math.floor(Math.random() * catQuotes.length);
+    } while (quoteIndex === previousQuote);
+
+    previousQuote = quoteIndex;
+
+    const speech = document.getElementById("cat-speech");
+    speech.textContent = catQuotes[quoteIndex];
+    speech.classList.add("visible");
+
+    clearTimeout(speechTimer);
+    speechTimer = setTimeout(() => {
+      speech.classList.remove("visible");
+    }, 7000);
+
+    cat.classList.remove("cat-bounce");
+    void cat.offsetWidth;
+    cat.classList.add("cat-bounce");
+
+    catClicks++;
+
+    try {
+      localStorage.setItem("scholarCatClicks", catClicks);
+    } catch (e) {}
+
+    if (catAchievements[catClicks]) {
+      unlockAchievement(catAchievements[catClicks]);
+    }
+  }
+
+  function unlockAchievement(title) {
+    const popup = document.getElementById("cat-achievement");
+
+    document.getElementById("achievement-title").textContent = title;
+
+    popup.classList.add("visible");
+
+    clearTimeout(achievementTimer);
+
+    achievementTimer = setTimeout(() => {
+      popup.classList.remove("visible");
+    }, 4500);
+  }
+</script>
 </div>
 </div>
 <div class="tagline">
@@ -182,29 +309,6 @@ Seattle, WA</p>
 </div>
 </div>
 </div>
-</div>
-<div id="research" class="retro-window">
-<div class="window-bar">
-<p>current_inquiries.txt</p>
-<p><span class="window-controls" aria-hidden="true">_ □ ×</span></p>
-</div>
-<div class="window-body">
-<div class="section-label">
-<p>Current inquiries_</p>
-</div>
-<div class="inquiry">
-<p>01 / Aging &amp; the human condition</p>
-</div>
-<div class="inquiry">
-<p>02 / Death, dying &amp; preparedness</p>
-</div>
-<div class="inquiry">
-<p>03 / Digital health &amp; human-centered care</p>
-</div>
-</div>
-</div>
-<div class="web-badge">
-<p>BEST VIEWED WITH CURIOSITY</p>
 </div>
 <div class="taskbar">
 <p><a href="./index.html" class="start-button">✳ Start</a></p>
@@ -690,7 +794,7 @@ Seattle, WA</p>
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>YUNI CHUNG / EST. 2026</p>
+<p>© 2026 Yoongi Chung</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
