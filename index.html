@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Yoongi (Yuni) Chung – Nursing Scholar OS</title>
+<title>Yuniverse</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,7 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./favicon3.png" rel="icon" type="image/png">
+<link href="./favicon4.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -74,9 +74,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="theme.js"></script>
 
 
-<link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -87,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Nursing Scholar OS</span>
+    <span class="navbar-title">Yuniverse</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -186,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
 
   <div id="cat-speech" class="cat-speech" role="status" aria-live="polite"></div>
 
-  <img id="random-cat" class="hero-cat" src="cat1.png" alt="Pixel art scholar cat">
+<img id="random-cat" class="hero-cat" src="cat1.png" alt="Pixel art scholar cat" role="button" tabindex="0" aria-label="Interact with the scholar cat" title="Psst... click me!" onclick="switchCat()" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); switchCat(); }">
 
 </div>
 
@@ -201,7 +201,20 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 <script>
-  const cats = ["cat1.png", "cat2.png"];
+const catSets = {
+  day: ["cat1.png", "cat2.png"],
+  night: ["cat3.png", "cat4.png"]
+};
+
+function getActiveCats() {
+const theme = window.getYuniverseTheme
+  ? window.getYuniverseTheme()
+  : "day";
+
+  return catSets[theme];
+}
+
+let cats = getActiveCats();
 
   const catQuotes = [
     "Publish or purr-ish.",
@@ -223,6 +236,18 @@ ul.task-list li input[type="checkbox"] {
     "Academically curious. Emotionally unavailable.",
     "Major revisions? Again?"
   ];
+  const cosmicQuotes = [
+  "Houston, we have a research gap.",
+  "Correlation is not causation, Earthling.",
+  "Peer review transcends galaxies.",
+  "My dissertation is light-years away.",
+  "Searching for statistically significant life.",
+  "One small step for cat, one giant leap for nursing.",
+  "Reviewer 2 must be from another planet.",
+  "The universe requires further investigation.",
+  "Lost in space and the literature.",
+  "Currently orbiting my research question."
+];
 
   const catAchievements = {
     1: "Curious Visitor",
@@ -244,6 +269,21 @@ ul.task-list li input[type="checkbox"] {
   } catch (e) {}
 
   document.getElementById("random-cat").src = cats[currentCat];
+  window.addEventListener("yuniverse-theme-change", function () {
+
+  cats = getActiveCats();
+
+  currentCat = Math.floor(Math.random() * cats.length);
+
+  document.getElementById("random-cat").src = cats[currentCat];
+
+  const speech = document.getElementById("cat-speech");
+
+  speech.classList.remove("visible");
+
+  clearTimeout(speechTimer);
+
+});
 
   function switchCat() {
     currentCat = (currentCat + 1) % cats.length;
@@ -251,16 +291,24 @@ ul.task-list li input[type="checkbox"] {
     const cat = document.getElementById("random-cat");
     cat.src = cats[currentCat];
 
-    let quoteIndex;
+const activeQuotes =
+  window.getYuniverseTheme() === "night"
+    ? [...catQuotes, ...cosmicQuotes]
+    : catQuotes;
 
-    do {
-      quoteIndex = Math.floor(Math.random() * catQuotes.length);
-    } while (quoteIndex === previousQuote);
+let quoteIndex;
 
-    previousQuote = quoteIndex;
+do {
+  quoteIndex = Math.floor(
+    Math.random() * activeQuotes.length
+  );
+} while (quoteIndex === previousQuote);
 
-    const speech = document.getElementById("cat-speech");
-    speech.textContent = catQuotes[quoteIndex];
+previousQuote = quoteIndex;
+
+const speech = document.getElementById("cat-speech");
+
+speech.textContent = activeQuotes[quoteIndex];
     speech.classList.add("visible");
 
     clearTimeout(speechTimer);
