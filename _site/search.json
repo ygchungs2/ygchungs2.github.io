@@ -1,40 +1,5 @@
 [
   {
-    "objectID": "research.html#research-projects",
-    "href": "research.html#research-projects",
-    "title": "Research",
-    "section": "Research Projects",
-    "text": "Research Projects"
-  },
-  {
-    "objectID": "research.html#publications",
-    "href": "research.html#publications",
-    "title": "Research",
-    "section": "Publications",
-    "text": "Publications"
-  },
-  {
-    "objectID": "research.html#conference-presentations",
-    "href": "research.html#conference-presentations",
-    "title": "Research",
-    "section": "Conference Presentations",
-    "text": "Conference Presentations"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Yoongi (Yuni) Chung",
-    "section": "",
-    "text": "✉\n  Contact\n\n\n\n  ▣\n  Scholar\n\n\n\n  ▤\n  Lab Notes\n\n\n\n  🐾\n  Cat.exe\n\n\n\n\n\nabout_yuni.txt\n_ □ ×\n\n\n\n\n[ NURSING SCHOLAR ]\n\n\n\nYoongi (Yuni)Chung\n\n\n\n\n  \n\n  \n\n\n\n\n  \n    Achievement unlocked!\n  \n  \n    ★\n    \n  \n\n\n\n\n\n\nNurse. Researcher. Perpetually curious.\n\n\nPhD Student / School of Nursing\nUniversity of Washington\nSeattle, WA\n\n\n\n\n\n✳ Start\nabout_yuni.txt\n● ONLINE"
-  },
-  {
     "objectID": "research.html#peer-reviewed-publications",
     "href": "research.html#peer-reviewed-publications",
     "title": "Research",
@@ -42,11 +7,25 @@
     "text": "Peer-reviewed publications\n\n2026\n\nYoung adults’ perceptions of digital health technology for improving exercise: A qualitative study.\nKim, J.-S., Kwon, S., Chung, Y., & Shin, H. (2026).\nDigital Health, 12, 1–12.\n\n\n\n2025\n\nEffects of digital health technology literacy, health empowerment, and self-efficacy on health-promoting behaviors among adults in South Korea.\nKim, J. S., Kim, H., Shin, H., & Chung, Y. (2025).\nJournal of Posthumanism, 5(4), 1073–1088.\n\n\nHealth-promoting behavior and health empowerment by types of digital health technology literacy.\nShin, H., Kim, H., Chung, Y., Kim, B., & Kim, J. S. (2025).\nInternational Journal of Healthcare Information Systems and Informatics, 20(1), 1–13.\n\n\nSecond-victim distress, organizational support, and interprofessional collaboration and posttraumatic growth in nurses.\nShin, H., Kim, J.-S., & Chung, Y. (2025).\nInternational Nursing Review, 72(1), e13081.\n\n\n\n2024\n\nResearch trends on metabolic syndrome in digital health care using topic modeling: Systematic search of abstracts.\nLee, K., Chung, Y., & Kim, J. S. (2024).\nJournal of Medical Internet Research, 26, e53873.\n\n\nAssociation between health-related behaviors and obstructive sleep apnea among Korean adults.\nChung, Y., & Kim, J. S. (2024).\nScientific Reports, 14(1), 21244.\n\n\nThe role of health empowerment on digital health technology literacy by generation.\nChung, Y., Shin, H., Kim, H., & Kim, J. S. (2024).\nAmerican Journal of Health Behavior, 48(4), 91–102.\n\n\nAssociation between the transition to metabolically unhealthy obesity and lifestyle behavior: A nationwide cohort study.\nLee, H. H., Shin, H., Chung, Y., & Kim, J.-S. (2024).\nPublic Health Nursing, 41(4), 675–683."
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yoongi (Yuni) Chung",
     "section": "",
-    "text": "Research\nORCID ↗\n\n\n\nResearch Interests\n_ □ ×\n\n\n\n01 / Palliative and End-of-Life Care\nDeath preparedness, patient–caregiver dyads, and decision-making in serious illness.\n\n\n02 / Artificial Intelligence and Digital Health\nPatient-centered technologies and technology-enabled healthcare interventions.\n\n\n03 / Aging and Chronic Illness\nFrailty, multimorbidity, and healthy aging.\n\n\n\n\n\nResearch Projects\n_ □ ×\n\n\n\n2026 – PRESENT\n\nVOCALE Project\nResearch Assistant\nUniversity of Washington, School of Nursing\nPI: Oleg Zaslavsky, PhD\nDigital health interventions for frailty and healthy aging in residential communities. My work involves cluster randomized controlled trial methodology, intervention development, REDCap-based research data infrastructure, and community-based implementation.\n\n\n\n2023 – 2025\n\nDigital Health and Chronic Disease\nResearch Assistant\nChung-Ang University, College of Nursing\nResearch on digital health technologies for metabolic syndrome prevention and management, health behaviors, and population-based quantitative analysis.\n\n\n\n\n\n\nPublications\n_ □ ×\n\n\n/* ========================================== PUBLICATION LINKS ========================================== */\n.research-page a.publication-title { color: var(–accent, #801E26); text-decoration: none; cursor: pointer; transition: color 0.2s ease; }\n.research-page a.publication-title:hover { color: #A34848; text-decoration: underline; text-underline-offset: 4px; }\n.research-page a.publication-title::after { content: ” ↗“; font-size: 0.85em; opacity: 0.65; }\n.research-page a.publication-title:focus-visible { outline: 2px solid #801E26; outline-offset: 4px; }\n\n\n\n\nConference Presentations\n_ □ ×\n\n\n\n2026\n\nMultimorbidity patterns and health-related quality of life in middle-aged women by menopausal status: A latent class analysis.\nChung, Y., & Kim, J.-S. (2026).\nWestern Institute of Nursing (WIN) Conference.\nPoster presentation\n\n\nPreliminary results from a scoping review on literature-based interventions for people living with dementia.\nMcKiddy, S., Chung, Y., Peng, W., Lee, H.-N., Pergol-Metko, P., Maloy, C., & Belza, B. (2026).\nHealthy Aging Forum, University of Washington, Seattle, WA.\nPoster presentation\n\n\n\n2023\n\nPredicting metabolically unhealthy obesity among young metabolically healthy obesity population: A nationwide population-based study.\nKim, J. S., Lee, H., Shin, H., & Chung, Y. (2023).\n14th International Nursing Conference.\nPoster presentation\n\n\nThe effects of second victim distress, organizational support, and interprofessional collaboration on post-traumatic growth in nurses.\nShin, H., Chung, Y., & Kim, J. (2023).\n14th International Nursing Conference.\nPoster presentation"
+    "text": "✉\n  Contact\n\n\n\n  ▣\n  Scholar\n\n\n\n  ▤\n  Lab Notes\n\n\n\n  🐾\n  Cat.exe\n\n\n\n\n\nabout_yuni.txt\n_ □ ×\n\n\n\n\n[ NURSING SCHOLAR ]\n\n\n\nYoongi (Yuni)Chung\n\n\n\n\n  \n\n\n\n\n\n\n  \n    Achievement unlocked!\n  \n  \n    ★\n    \n  \n\n\n\n\n\n\nNurse. Researcher. Perpetually curious.\n\n\nPhD Student / School of Nursing\nUniversity of Washington\nSeattle, WA\n\n\n\n\n\n✳ Start\nabout_yuni.txt\n● ONLINE"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "CV.pdf\n_ □ ×\n\n\n\nPhD Student in Nursing\nUniversity of Washington\n↓ Download CV"
+  },
+  {
+    "objectID": "cv.html#yoongi-yuni-chung",
+    "href": "cv.html#yoongi-yuni-chung",
+    "title": "CV",
+    "section": "Yoongi (Yuni) Chung",
+    "text": "Yoongi (Yuni) Chung\nPhD Student in Nursing\nUniversity of Washington\n↓ Download CV"
   },
   {
     "objectID": "about.html#yoongi-yuni-chung",
@@ -80,22 +59,8 @@
     "objectID": "experiments.html#herizon",
     "href": "experiments.html#herizon",
     "title": "Experiments",
-    "section": "",
-    "text": "Meet the HER on your Horizon.   \nNucleate PNW × CDL Seattle\nWomen’s Health Research Acceleration Challenge\nHERizon is a digital health prototype exploring the future of women’s health and mobility through computer vision and predictive modeling.\nThe prototype combines a camera-based five-times sit-to-stand assessment with data-driven health projections. It draws on NHATS and NHANES data, analyzed separately, to explore personalized insights into mobility and health.\n\nWomen’s Health\nComputer Vision\nPredictive Modeling\nDigital Health\n\n\n\n\n\nClinical and nursing research perspective\nResearch-informed health assessment and product development\nInterpretation of health-related data\nPitch presentation and research communication\n\n\n\n\nDamien Park, Kevin Lee, Wenting Peng, Zengyu Chen, Hongyu Yu, and Yoongi (Yuni) Chung.\nDeveloped as a hackathon prototype for exploratory purposes."
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "CV",
-    "section": "",
-    "text": "CV.pdf\n_ □ ×\n\n\n\nPhD Student in Nursing\nUniversity of Washington\n↓ Download CV"
-  },
-  {
-    "objectID": "cv.html#yoongi-yuni-chung",
-    "href": "cv.html#yoongi-yuni-chung",
-    "title": "CV",
-    "section": "",
-    "text": "PhD Student in Nursing\nUniversity of Washington\n↓ Download CV"
+    "section": "HERizon",
+    "text": "HERizon\nMeet the HER on your Horizon.   \nNucleate PNW × CDL Seattle\nWomen’s Health Research Acceleration Challenge\nHERizon is a digital health prototype exploring the future of women’s health and mobility through computer vision and predictive modeling.\nThe prototype combines a camera-based five-times sit-to-stand assessment with data-driven health projections. It draws on NHATS and NHANES data, analyzed separately, to explore personalized insights into mobility and health.\n\nWomen’s Health\nComputer Vision\nPredictive Modeling\nDigital Health\n\n\n\nMy contribution\n\nClinical and nursing research perspective\nResearch-informed health assessment and product development\nInterpretation of health-related data\nPitch presentation and research communication\n\n\n\nTeam\nDamien Park, Kevin Lee, Wenting Peng, Zengyu Chen, Hongyu Yu, and Yoongi (Yuni) Chung.\nDeveloped as a hackathon prototype for exploratory purposes."
   },
   {
     "objectID": "lab-notes.html",
@@ -108,7 +73,7 @@
     "objectID": "lab-notes.html#thinking-in-progress.",
     "href": "lab-notes.html#thinking-in-progress.",
     "title": "Lab Notes",
-    "section": "",
-    "text": "A collection of unfinished thoughts, research reflections, methodological questions, and things I am curious about.\n\nNo entries yet. ▌"
+    "section": "Thinking in progress.",
+    "text": "Thinking in progress.\nA collection of unfinished thoughts, research reflections, methodological questions, and things I am curious about.\n\nNo entries yet. ▌"
   }
 ]

@@ -1,19 +1,26 @@
-
 project:
   type: website
   output-dir: _site
   resources:
     - cat1.png
     - cat2.png
-    - favicon3.png
+    - cat3.png
+    - cat4.png
+    - styles-retro.css
+    - theme.js
+    - favicon4.png
+    - favicon5.png
     - profile.jpg
     - win.jpg
     - herizon.mp4
     - CV_Yoongi_Chung.pdf
+    - styles.css
+    - styles-retro.css
+    - theme.js
 
 website:
-  title: "Nursing Scholar OS"
-  favicon: favicon3.png
+  title: "Yuniverse"
+  favicon: favicon4.png
   site-url: https://ygchungs2.github.io/
   description: "Academic website of Yoongi (Yuni) Chung, PhD student in Nursing at the University of Washington."
 
@@ -41,6 +48,8 @@ website:
 format:
   html:
     theme: cosmo
-    css: styles.css
     toc: false
     anchor-sections: false
+    include-in-header:
+      text: |
+        <script src="theme.js"></script>

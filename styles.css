@@ -1,21 +1,21 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 /* ==========================================
-   NURSING SCHOLAR OS
+   YUNIVERSE
    Yoongi (Yuni) Chung
-   Version 1.0 / Est. 2026
+   Version 2.0 / Est. 2026
    ========================================== */
 
 /* 01 — DESIGN TOKENS */
 
 :root {
-  --paper: #FAF0B5;
-  --window: #FFF6CD;
-  --accent: #801E26;
-  --ink: #382520;
-  --muted: #79664D;
-  --line: #D7C991;
+  --paper: #0C1028;
+  --window: #191D39;
+  --accent: #D6C7EE;
+  --ink: #F0EDFF;
+  --muted: #AAA6C8;
+  --line: #57547E;
 
   --sans: "Space Grotesk", sans-serif;
   --pixel: "Pixelify Sans", monospace;
@@ -140,7 +140,7 @@ body:has(.desktop) #title-block-header {
 }
 
 .desktop-icon:hover {
-  background: rgba(128, 30, 38, 0.08);
+  background: rgba(214, 199, 238, 0.08);
   outline: 1px dashed var(--accent);
 }
 
@@ -736,14 +736,14 @@ blockquote {
    ========================================== */
 
 .research-page a.publication-title {
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   text-decoration: none;
   cursor: pointer;
   transition: color 0.2s ease;
 }
 
 .research-page a.publication-title:hover {
-  color: #A34848;
+  color: #F6DFA5;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -755,7 +755,7 @@ blockquote {
 }
 
 .research-page a.publication-title:focus-visible {
-  outline: 2px solid #801E26;
+  outline: 2px solid #D6C7EE;
   outline-offset: 4px;
 }
 
@@ -777,7 +777,7 @@ blockquote {
   font-size: clamp(2.8rem, 5vw, 4.5rem);
   font-weight: 600;
   letter-spacing: -0.05em;
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   margin: 0;
   border: none;
 }
@@ -795,7 +795,7 @@ blockquote {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--accent, #801E26);
+  border: 1px solid var(--accent, #D6C7EE);
   border-radius: 0;
 }
 
@@ -806,7 +806,7 @@ blockquote {
 .profile-bio h2 {
   font-size: clamp(1.8rem, 3vw, 2.6rem);
   font-weight: 600;
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   letter-spacing: -0.04em;
   margin: 0 0 15px;
   border: none;
@@ -818,7 +818,7 @@ blockquote {
   line-height: 1.8;
   padding-bottom: 20px;
   margin-bottom: 24px;
-  border-bottom: 1px solid var(--line, #D7C991);
+  border-bottom: 1px solid var(--line, #57547E);
 }
 
 .profile-bio p {
@@ -842,8 +842,8 @@ blockquote {
 .profile-links a {
   display: block;
   padding: 9px 12px;
-  border: 1px solid var(--accent, #801E26);
-  color: var(--accent, #801E26);
+  border: 1px solid var(--accent, #D6C7EE);
+  color: var(--accent, #D6C7EE);
   font-family: var(--mono);
   font-size: 13px;
   text-decoration: none;
@@ -851,15 +851,15 @@ blockquote {
 }
 
 .profile-links a:hover {
-  background: var(--accent, #801E26);
-  color: var(--paper, #FAF0B5);
+  background: var(--accent, #D6C7EE);
+  color: var(--paper, #0C1028);
 }
 
 /* Education and experience */
 
 .academic-entry {
   padding: 22px 0;
-  border-bottom: 1px dashed var(--line, #D7C991);
+  border-bottom: 1px dashed var(--line, #57547E);
 }
 
 .academic-entry:first-child {
@@ -874,14 +874,14 @@ blockquote {
 .about-date {
   font-family: var(--mono);
   font-size: 12px;
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   letter-spacing: 0.04em;
 }
 
 .academic-entry h3 {
   font-size: 1.4rem;
   font-weight: 500;
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   margin: 10px 0;
 }
 
@@ -919,7 +919,7 @@ blockquote {
   font-family: var(--sans, sans-serif);
   font-size: 1.65rem;
   font-weight: 400;
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   margin: 0 0 12px;
   letter-spacing: -0.03em;
 }
@@ -957,8 +957,8 @@ blockquote {
 
 .interest-tag {
   display: inline-block;
-  border: 1px solid var(--accent, #801E26);
-  color: var(--accent, #801E26);
+  border: 1px solid var(--accent, #D6C7EE);
+  color: var(--accent, #D6C7EE);
   padding: 6px 10px;
   font-family: var(--mono, monospace);
   font-size: 11px;
@@ -995,14 +995,14 @@ blockquote {
 .about-page .window-body > h2 {
   font-size: 1.4rem;
   font-weight: 500;
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   border: none;
   margin: 0 0 15px;
 }
 
 .about-page hr {
   border: 0;
-  border-top: 1px dashed var(--line, #D7C991);
+  border-top: 1px dashed var(--line, #57547E);
   margin: 22px 0;
 }
 
@@ -1031,7 +1031,7 @@ blockquote {
   padding: 0;
   background: transparent;
   border: none;
-  color: var(--accent, #801E26);
+  color: var(--accent, #D6C7EE);
   font-family: inherit;
   font-size: inherit;
   cursor: pointer;
@@ -1067,7 +1067,7 @@ blockquote {
   padding: 14px 6px;
   background: transparent;
   border: 1px solid transparent;
-  color: var(--accent, #801E26) !important;
+  color: var(--accent, #D6C7EE) !important;
   font-family: inherit;
   font-size: 14px;
   text-decoration: none !important;
@@ -1082,8 +1082,8 @@ blockquote {
 }
 
 .desktop-shortcut:hover {
-  background: rgba(128, 30, 38, 0.06);
-  border: 1px dashed #801E26;
+  background: rgba(214, 199, 238, 0.06);
+  border: 1px dashed #D6C7EE;
 }
 
 .desktop-shortcut:hover .icon-symbol {
@@ -1095,7 +1095,7 @@ blockquote {
 }
 
 .desktop-shortcut:focus-visible {
-  outline: 2px solid #801E26;
+  outline: 2px solid #D6C7EE;
   outline-offset: 2px;
 }
 
@@ -1122,10 +1122,10 @@ blockquote {
   width: 220px;
   max-width: 80vw;
   padding: 12px 15px;
-  background: #FFF9DF;
-  color: #801E26;
-  border: 2px solid #801E26;
-  box-shadow: 4px 4px 0 #D7C991;
+  background: #25284B;
+  color: #D6C7EE;
+  border: 2px solid #D6C7EE;
+  box-shadow: 4px 4px 0 #57547E;
   font-family: var(--mono, monospace);
   font-size: 12px;
   line-height: 1.5;
@@ -1150,9 +1150,9 @@ blockquote {
   left: calc(50% - 7px);
   width: 14px;
   height: 14px;
-  background: #FFF9DF;
-  border-right: 2px solid #801E26;
-  border-bottom: 2px solid #801E26;
+  background: #25284B;
+  border-right: 2px solid #D6C7EE;
+  border-bottom: 2px solid #D6C7EE;
   transform: rotate(45deg);
 }
 
@@ -1182,9 +1182,9 @@ blockquote {
   right: 24px;
   width: 300px;
   max-width: calc(100vw - 48px);
-  background: #FFF6CD;
-  border: 2px solid #801E26;
-  box-shadow: 5px 5px 0 #D7C991;
+  background: #191D39;
+  border: 2px solid #D6C7EE;
+  box-shadow: 5px 5px 0 #57547E;
   z-index: 9999;
   opacity: 0;
   visibility: hidden;
@@ -1200,8 +1200,8 @@ blockquote {
 }
 
 .achievement-bar {
-  background: #801E26;
-  color: #FFF6CD;
+  background: #D6C7EE;
+  color: #191D39;
   padding: 8px 12px;
   font-family: "Pixelify Sans", monospace;
   font-size: 15px;
@@ -1212,7 +1212,7 @@ blockquote {
   align-items: center;
   gap: 14px;
   padding: 18px;
-  color: #801E26;
+  color: #D6C7EE;
   font-family: var(--mono, monospace);
   font-size: 14px;
 }
@@ -1276,4 +1276,64 @@ blockquote {
     max-height: 180px !important;
     flex: 0 0 auto !important;
   }
+}
+
+/* 16 — COSMIC VISUAL THEME (layout unchanged) */
+:root {
+  --galaxy: #38345C;
+  --nebula: #8075B1;
+  --starlight: #F6DFA5;
+  --bs-body-color: var(--ink);
+  --bs-body-bg: var(--paper);
+  --bs-link-color: var(--accent);
+  --bs-link-hover-color: var(--starlight);
+  --bs-border-color: var(--line);
+}
+body {
+  color-scheme: dark;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(1px 1px at 21px 37px, #D6C7EE 95%, transparent),
+    radial-gradient(1px 1px at 112px 81px, #8075B1 95%, transparent),
+    radial-gradient(1.5px 1.5px at 176px 129px, #F6DFA5 90%, transparent),
+    radial-gradient(1px 1px at 64px 158px, #AAA6C8 95%, transparent),
+    radial-gradient(ellipse at 85% 15%, #25284B 0%, transparent 60%);
+  background-size: 223px 197px, 271px 233px, 347px 293px, 193px 251px, 100% 100%;
+  background-attachment: fixed;
+}
+#quarto-content { background: transparent; }
+.navbar, .nav-footer { background: var(--window) !important; border-color: var(--line); }
+.navbar-brand, .navbar .nav-link, .nav-footer, .nav-footer p,
+.nav-footer a, .nav-footer .nav-link { color: var(--accent) !important; }
+.navbar .nav-link:hover { background: var(--galaxy); color: var(--ink) !important; }
+.navbar-toggler { border-color: var(--nebula); }
+.navbar-toggler-icon { filter: brightness(0) invert(1); }
+.retro-window { border-color: var(--nebula); box-shadow: 5px 5px 0 #080B1D; }
+.window-bar, .achievement-bar { background: var(--galaxy); color: var(--ink); }
+.hero-section h1 { color: var(--ink); }
+.taskbar { background: var(--window); border-color: var(--nebula); }
+.start-button, .web-badge { box-shadow: 2px 2px 0 #080B1D; }
+.cat-speech, .cat-achievement { border-color: var(--nebula); box-shadow: 4px 4px 0 #080B1D; }
+.cat-speech::after { border-color: var(--nebula); }
+.achievement-icon { color: var(--starlight); }
+.cat-launcher .icon-symbol { filter: none; }
+.btn-primary { --bs-btn-color: #F0EDFF; --bs-btn-bg: #38345C; --bs-btn-border-color: #8075B1; --bs-btn-hover-color: #0C1028; --bs-btn-hover-bg: #D6C7EE; --bs-btn-hover-border-color: #D6C7EE; --bs-btn-active-color: #0C1028; --bs-btn-active-bg: #D6C7EE; --bs-btn-active-border-color: #D6C7EE; }
+#quarto-search svg { color: var(--accent); }
+.dropdown-menu, .aa-Panel, .aa-DetachedFormContainer { background: var(--window); color: var(--ink); }
+.dropdown-item { color: var(--ink); }
+.dropdown-item:hover { background: var(--galaxy); color: var(--ink); }
+/* Interactive Scholar Cat */
+
+#random-cat {
+  cursor: pointer;
+  transition: filter 0.2s ease;
+}
+
+#random-cat:hover {
+  filter: brightness(1.12);
+}
+
+#random-cat:focus-visible {
+  outline: 2px dashed var(--accent);
+  outline-offset: 6px;
 }

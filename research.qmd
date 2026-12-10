@@ -3,6 +3,14 @@
 title: "Research"
 page-layout: full
 title-block-style: none
+include-in-header:
+  text: |
+    <script src="theme.js"></script>
+    <style>
+    #title-block-header {
+      display: none !important;
+    }
+    </style>
 ---
 
 :::::::: {.research-page}

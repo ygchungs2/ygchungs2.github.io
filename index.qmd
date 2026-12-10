@@ -1,6 +1,7 @@
 
 ---
 title: "Yoongi (Yuni) Chung"
+pagetitle: "Yuniverse"
 page-layout: full
 title-block-style: none
 ---
@@ -72,10 +73,16 @@ about_yuni.txt
   <div id="cat-speech" class="cat-speech"
        role="status" aria-live="polite"></div>
 
-  <img id="random-cat"
-       class="hero-cat"
-       src="cat1.png"
-       alt="Pixel art scholar cat">
+<img id="random-cat"
+     class="hero-cat"
+     src="cat1.png"
+     alt="Pixel art scholar cat"
+     role="button"
+     tabindex="0"
+     aria-label="Interact with the scholar cat"
+     title="Psst... click me!"
+     onclick="switchCat()"
+     onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); switchCat(); }">
 
 </div>
 
@@ -91,7 +98,20 @@ about_yuni.txt
 </div>
 
 <script>
-  const cats = ["cat1.png", "cat2.png"];
+const catSets = {
+  day: ["cat1.png", "cat2.png"],
+  night: ["cat3.png", "cat4.png"]
+};
+
+function getActiveCats() {
+const theme = window.getYuniverseTheme
+  ? window.getYuniverseTheme()
+  : "day";
+
+  return catSets[theme];
+}
+
+let cats = getActiveCats();
 
   const catQuotes = [
     "Publish or purr-ish.",
@@ -113,6 +133,18 @@ about_yuni.txt
     "Academically curious. Emotionally unavailable.",
     "Major revisions? Again?"
   ];
+  const cosmicQuotes = [
+  "Houston, we have a research gap.",
+  "Correlation is not causation, Earthling.",
+  "Peer review transcends galaxies.",
+  "My dissertation is light-years away.",
+  "Searching for statistically significant life.",
+  "One small step for cat, one giant leap for nursing.",
+  "Reviewer 2 must be from another planet.",
+  "The universe requires further investigation.",
+  "Lost in space and the literature.",
+  "Currently orbiting my research question."
+];
 
   const catAchievements = {
     1: "Curious Visitor",
@@ -134,6 +166,21 @@ about_yuni.txt
   } catch (e) {}
 
   document.getElementById("random-cat").src = cats[currentCat];
+  window.addEventListener("yuniverse-theme-change", function () {
+
+  cats = getActiveCats();
+
+  currentCat = Math.floor(Math.random() * cats.length);
+
+  document.getElementById("random-cat").src = cats[currentCat];
+
+  const speech = document.getElementById("cat-speech");
+
+  speech.classList.remove("visible");
+
+  clearTimeout(speechTimer);
+
+});
 
   function switchCat() {
     currentCat = (currentCat + 1) % cats.length;
@@ -141,16 +188,24 @@ about_yuni.txt
     const cat = document.getElementById("random-cat");
     cat.src = cats[currentCat];
 
-    let quoteIndex;
+const activeQuotes =
+  window.getYuniverseTheme() === "night"
+    ? [...catQuotes, ...cosmicQuotes]
+    : catQuotes;
 
-    do {
-      quoteIndex = Math.floor(Math.random() * catQuotes.length);
-    } while (quoteIndex === previousQuote);
+let quoteIndex;
 
-    previousQuote = quoteIndex;
+do {
+  quoteIndex = Math.floor(
+    Math.random() * activeQuotes.length
+  );
+} while (quoteIndex === previousQuote);
 
-    const speech = document.getElementById("cat-speech");
-    speech.textContent = catQuotes[quoteIndex];
+previousQuote = quoteIndex;
+
+const speech = document.getElementById("cat-speech");
+
+speech.textContent = activeQuotes[quoteIndex];
     speech.classList.add("visible");
 
     clearTimeout(speechTimer);
