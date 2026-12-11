@@ -54,3 +54,4 @@ format:
     include-in-header:
       text: |
         <script src="theme.js"></script>
+        <meta name="google-site-verification" content="9BmQ-21CJx56pY3ex2LxeYFfZRjM5DzOFOYsH7dZHv8" />
