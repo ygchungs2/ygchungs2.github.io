@@ -1513,3 +1513,21 @@ body {
   margin: 0 !important;
   border-radius: 2px;
 }
+/* Minimal Footer Counter */
+
+.nav-footer #visitor-count {
+  display: inline-block;
+  background: transparent !important;
+  color: inherit !important;
+  font-family: "Pixelify Sans", monospace;
+  font-size: 13px !important;
+  letter-spacing: 2px !important;
+  padding: 0 !important;
+  margin: 0 0 0 5px !important;
+  border: none !important;
+}
+
+.nav-footer-center {
+  font-family: "Pixelify Sans", monospace;
+  font-size: 12px;
+}

@@ -227,3 +227,24 @@ document.addEventListener("DOMContentLoaded", updateFavicon);
 
   document.head.appendChild(analytics);
 })();
+/* Footer Visitor Counter */
+
+document.addEventListener("DOMContentLoaded", function () {
+  const counter = document.getElementById("visitor-count");
+
+  if (!counter) return;
+
+  fetch("https://yuniverse.goatcounter.com/counter/TOTAL.json")
+    .then(response => {
+      if (!response.ok) throw new Error("Counter unavailable");
+      return response.json();
+    })
+    .then(data => {
+      counter.textContent = String(data.count)
+        .replace(/\D/g, "")
+        .padStart(6, "0");
+    })
+    .catch(() => {
+      counter.textContent = "------";
+    });
+});
