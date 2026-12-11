@@ -365,34 +365,6 @@ Seattle, WA</p>
 </div>
 </div>
 </div>
-<div class="visitor-window">
-  <div class="visitor-title">
-    visitor_log.exe
-  </div>
-
-  <div class="visitor-body">
-    <div class="visitor-label">YUNIVERSE VISITS</div>
-    <div id="visitor-count">------</div>
-    <div class="visitor-message">
-      Another curious mind in the Yuniverse.
-    </div>
-  </div>
-</div>
-
-<script>
-fetch("https://yuniverse.goatcounter.com/counter/TOTAL.json")
-  .then(response => {
-    if (!response.ok) throw new Error("Counter unavailable");
-    return response.json();
-  })
-  .then(data => {
-    document.getElementById("visitor-count").textContent =
-      String(data.count).replace(/\D/g, "").padStart(6, "0");
-  })
-  .catch(() => {
-    document.getElementById("visitor-count").textContent = "------";
-  });
-</script>
 
 
 
@@ -873,8 +845,8 @@ fetch("https://yuniverse.goatcounter.com/counter/TOTAL.json")
 <p>© 2026 Yoongi Chung</p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+<p>VISITS</p>
+</div>
     <div class="nav-footer-right">
 <p>Curiosity has nine lives.</p>
 </div>

@@ -1486,3 +1486,16 @@ blockquote {
   font-family: "Pixelify Sans", monospace;
   font-size: 12px;
 }
+/* Footer Counter Final Style */
+
+.nav-footer-center #visitor-count {
+  background: none !important;
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  letter-spacing: 1px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}

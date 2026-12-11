@@ -43,7 +43,7 @@ website:
 
   page-footer:
     left: "© 2026 Yoongi Chung"
-    center: 'VISITS <span id="visitor-count">------</span>'
+    center: "VISITS"
     right: "Curiosity has nine lives."
 
 format:
