@@ -1,9 +1,10 @@
 
 ---
 title: "Yoongi (Yuni) Chung"
-pagetitle: "Yuniverse"
+pagetitle: "Yoongi Chung (Yuni Chung) | Nursing Scholar"
 page-layout: full
 title-block-style: none
+description: "Yoongi Chung, also known as Yuni Chung, is a PhD student in Nursing at the University of Washington."
 ---
 
 :::::::::: {.desktop}
