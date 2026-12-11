@@ -207,3 +207,23 @@ document.addEventListener("DOMContentLoaded", updateFavicon);
   });
 
 })();
+/* ==========================================
+   YUNIVERSE VISITOR ANALYTICS
+   ========================================== */
+
+(function () {
+  if (document.getElementById("goatcounter-script")) return;
+
+  const analytics = document.createElement("script");
+
+  analytics.id = "goatcounter-script";
+  analytics.setAttribute(
+    "data-goatcounter",
+    "https://yuniverse.goatcounter.com/count"
+  );
+
+  analytics.async = true;
+  analytics.src = "https://gc.zgo.at/count.js";
+
+  document.head.appendChild(analytics);
+})();
